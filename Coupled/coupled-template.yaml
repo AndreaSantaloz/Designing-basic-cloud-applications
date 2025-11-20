@@ -1,6 +1,6 @@
 AWSTemplateFormatVersion: '2010-09-09'
 Description: 'ECS con NLB y VPC Link - Versión Acoplada'
-
+# Deje la app expuesta a internet para simplificar las pruebas y eso es suspenso
 Parameters:
   ImageUri:
     Type: String
